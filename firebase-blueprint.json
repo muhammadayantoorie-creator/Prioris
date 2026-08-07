@@ -1,0 +1,86 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User profile representation in the database",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "The Firebase Authentication unique user ID"
+        },
+        "email": {
+          "type": "string",
+          "description": "The user email address"
+        }
+      },
+      "required": ["uid"]
+    },
+    "Analysis": {
+      "title": "File Analysis Log",
+      "description": "A single document scan and vulnerability findings record",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Unique record identifier"
+        },
+        "userId": {
+          "type": "string",
+          "description": "Owner of the record"
+        },
+        "name": {
+          "type": "string",
+          "description": "Uploaded file name"
+        },
+        "size": {
+          "type": "integer",
+          "description": "File size in bytes"
+        },
+        "type": {
+          "type": "string",
+          "description": "File MIME type or extension"
+        },
+        "timestamp": {
+          "type": "integer",
+          "description": "Unix timestamp of creation"
+        },
+        "mode": {
+          "type": "string",
+          "description": "Scan mode (online or offline)"
+        },
+        "summary": {
+          "type": "string",
+          "description": "General summary description"
+        },
+        "highCount": {
+          "type": "integer",
+          "description": "Number of high-priority warnings"
+        },
+        "mediumCount": {
+          "type": "integer",
+          "description": "Number of medium-priority warnings"
+        },
+        "lowCount": {
+          "type": "integer",
+          "description": "Number of low-priority warnings"
+        },
+        "results": {
+          "type": "object",
+          "description": "The raw JSON result payload containing structured findings lists"
+        }
+      },
+      "required": ["id", "userId", "name", "size", "timestamp", "mode", "summary", "results"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": "User",
+      "description": "Stores basic user profiles."
+    },
+    "users/{userId}/analyses/{analysisId}": {
+      "schema": "Analysis",
+      "description": "Stores individual secure scans done by a specific user."
+    }
+  }
+}

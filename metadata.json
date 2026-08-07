@@ -1,0 +1,6 @@
+{
+  "name": "Prioris",
+  "description": "Enterprise AI Document Intelligence and Offline Copilot Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

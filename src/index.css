@@ -1,0 +1,420 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+/* 
+  =========================================================
+  ENTERPRISE SAAS DESIGN SYSTEM TOKENS (Deep Indigo & Emerald)
+  =========================================================
+*/
+
+:root,
+html[data-theme="indigo"],
+html[data-theme="aureolin"],
+html[data-theme="lime"] {
+  /* Brand Core Colors (Light Theme - Indigo Base) */
+  --c-primary: #4F46E5;          /* Deep Indigo */
+  --c-primary-hover: #4338CA;
+  --c-on-primary: #FFFFFF;
+  
+  --c-secondary: #10B981;        /* Emerald */
+  --c-secondary-hover: #059669;
+  --c-on-secondary: #FFFFFF;
+  
+  --c-accent: #06B6D4;           /* Cyan Accent */
+  --c-accent-hover: #0284C7;
+  --c-on-accent: #0F172A;
+  
+  /* Background & Surface */
+  --c-bg: #F8FAFC;               /* Soft Gray */
+  --c-surface: #FFFFFF;          /* Pure White */
+  --c-surface-elevated: #F1F5F9;
+  --c-surface-hover: #E2E8F0;
+  
+  /* Typography */
+  --c-text-primary: #0F172A;     /* Slate 900 */
+  --c-text-secondary: #475569;   /* Slate 600 */
+  --c-text-muted: #94A3B8;       /* Slate 400 */
+  --c-text-brand: #4F46E5;
+  
+  /* Borders & Shadows */
+  --c-border: #E2E8F0;
+  --c-border-strong: #CBD5E1;
+  --c-shadow: rgba(15, 23, 42, 0.05);
+  
+  /* Interactive Elements */
+  --c-icon: #4F46E5;
+  --c-link: #4F46E5;
+  
+  /* Feedback Colors */
+  --c-success: #22C55E;
+  --c-warning: #F59E0B;
+  --c-error: #EF4444;
+  --c-info: #3B82F6;
+  
+  /* Compatibility Tokens */
+  --color-primary: #4F46E5;
+  --color-primary-container: #EEF2FF;
+  --color-on-primary-container: #3730A3;
+  --color-background: #F8FAFC;
+  --color-surface: #FFFFFF;
+  --color-on-surface: #0F172A;
+  --color-on-surface-variant: #475569;
+  --color-surface-container: #F1F5F9;
+  --color-surface-container-high: #E2E8F0;
+  --color-outline: #94A3B8;
+  --color-outline-variant: #E2E8F0;
+  --color-secondary: #10B981;
+  --color-tertiary: #06B6D4;
+}
+
+/* Emerald Light Theme */
+html[data-theme="emerald"] {
+  --c-primary: #059669;
+  --c-primary-hover: #047857;
+  --c-on-primary: #FFFFFF;
+  --c-text-brand: #059669;
+  --c-icon: #059669;
+  --c-link: #059669;
+  --color-primary: #059669;
+  --color-primary-container: #ECFDF5;
+  --color-on-primary-container: #065F46;
+}
+
+/* Violet Light Theme */
+html[data-theme="violet"] {
+  --c-primary: #7C3AED;
+  --c-primary-hover: #6D28D9;
+  --c-on-primary: #FFFFFF;
+  --c-text-brand: #7C3AED;
+  --c-icon: #7C3AED;
+  --c-link: #7C3AED;
+  --color-primary: #7C3AED;
+  --color-primary-container: #F5F3FF;
+  --color-on-primary-container: #5B21B6;
+}
+
+/* Amber Light Theme */
+html[data-theme="amber"] {
+  --c-primary: #D97706;
+  --c-primary-hover: #B45309;
+  --c-on-primary: #FFFFFF;
+  --c-text-brand: #D97706;
+  --c-icon: #D97706;
+  --c-link: #D97706;
+  --color-primary: #D97706;
+  --color-primary-container: #FFFBEB;
+  --color-on-primary-container: #78350F;
+}
+
+/* Dark Mode Base Tokens */
+.dark,
+html.dark,
+html[data-theme="indigo"].dark,
+html[data-theme="aureolin"].dark,
+html[data-theme="lime"].dark {
+  --c-primary: #6366F1;          /* Indigo 500 */
+  --c-primary-hover: #818CF8;
+  --c-on-primary: #FFFFFF;
+  
+  --c-secondary: #34D399;        /* Emerald 400 */
+  --c-secondary-hover: #6EE7B7;
+  --c-on-secondary: #0F172A;
+  
+  --c-accent: #38BDF8;           /* Sky Blue */
+  --c-accent-hover: #7DD3FC;
+  --c-on-accent: #0F172A;
+  
+  /* Deep Obsidian Background & Glass Surface */
+  --c-bg: #0B0F19;               /* Obsidian Slate */
+  --c-surface: #131C2E;          /* Elevated Glass Card */
+  --c-surface-elevated: #1E293B; /* High Surface */
+  --c-surface-hover: #293548;
+  
+  /* Typography */
+  --c-text-primary: #F8FAFC;     /* Crisp White */
+  --c-text-secondary: #94A3B8;   /* Slate 400 */
+  --c-text-muted: #64748B;       /* Slate 500 */
+  --c-text-brand: #818CF8;
+  
+  /* Borders & Shadows */
+  --c-border: #1E293B;
+  --c-border-strong: #334155;
+  --c-shadow: rgba(0, 0, 0, 0.6);
+  
+  /* Interactive Elements */
+  --c-icon: #818CF8;
+  --c-link: #818CF8;
+  
+  /* Feedback Colors */
+  --c-success: #22C55E;
+  --c-warning: #FBBF24;
+  --c-error: #EF4444;
+  --c-info: #60A5FA;
+  
+  /* Compatibility Tokens */
+  --color-primary: #6366F1;
+  --color-primary-container: #1E1B4B;
+  --color-on-primary-container: #E0E7FF;
+  --color-background: #0B0F19;
+  --color-surface: #131C2E;
+  --color-on-surface: #F8FAFC;
+  --color-on-surface-variant: #94A3B8;
+  --color-surface-container: #1E293B;
+  --color-surface-container-high: #293548;
+  --color-outline: #64748B;
+  --color-outline-variant: #1E293B;
+  --color-secondary: #34D399;
+  --color-tertiary: #38BDF8;
+}
+
+/* Emerald Dark Theme */
+html[data-theme="emerald"].dark,
+html[data-theme="emerald"] .dark {
+  --c-primary: #34D399;
+  --c-primary-hover: #6EE7B7;
+  --c-text-brand: #34D399;
+  --c-icon: #34D399;
+  --c-link: #34D399;
+  --c-bg: #06131A;
+  --c-surface: #0E222D;
+  --c-surface-elevated: #16303E;
+  --color-primary: #34D399;
+  --color-primary-container: #064E3B;
+  --color-on-primary-container: #A7F3D0;
+  --color-background: #06131A;
+  --color-surface: #0E222D;
+}
+
+/* Violet Dark Theme */
+html[data-theme="violet"].dark,
+html[data-theme="violet"] .dark {
+  --c-primary: #A78BFA;
+  --c-primary-hover: #C4B5FD;
+  --c-text-brand: #A78BFA;
+  --c-icon: #A78BFA;
+  --c-link: #A78BFA;
+  --c-bg: #0E091B;
+  --c-surface: #1A132F;
+  --c-surface-elevated: #281D45;
+  --color-primary: #A78BFA;
+  --color-primary-container: #4C1D95;
+  --color-on-primary-container: #DDD6FE;
+  --color-background: #0E091B;
+  --color-surface: #1A132F;
+}
+
+/* Amber Dark Theme */
+html[data-theme="amber"].dark,
+html[data-theme="amber"] .dark {
+  --c-primary: #FBBF24;
+  --c-primary-hover: #FDE047;
+  --c-text-brand: #FBBF24;
+  --c-icon: #FBBF24;
+  --c-link: #FBBF24;
+  --c-bg: #14100B;
+  --c-surface: #241D14;
+  --c-surface-elevated: #362C1E;
+  --color-primary: #FBBF24;
+  --color-primary-container: #78350F;
+  --color-on-primary-container: #FEF3C7;
+  --color-background: #14100B;
+  --color-surface: #241D14;
+}
+
+/* --- GLOBAL BASE STYLES --- */
+html, body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--c-bg);
+  color: var(--c-text-primary);
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button, a, input, select, textarea {
+  touch-action: manipulation;
+}
+
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* --- REUSABLE SEMANTIC UTILITY CLASSES --- */
+.bg-app { background-color: var(--c-bg); }
+.bg-surface-card { background-color: var(--c-surface); }
+.bg-surface-elevated { background-color: var(--c-surface-elevated); }
+
+.bg-theme-primary { background-color: var(--c-primary); color: var(--c-on-primary); }
+.bg-theme-primary:hover { background-color: var(--c-primary-hover); }
+
+.bg-theme-secondary { background-color: var(--c-secondary); color: var(--c-on-secondary); }
+.bg-theme-secondary:hover { background-color: var(--c-secondary-hover); }
+
+.bg-theme-accent { background-color: var(--c-accent); color: var(--c-on-accent); }
+
+.text-theme-primary { color: var(--c-text-primary); }
+.text-theme-secondary { color: var(--c-text-secondary); }
+.text-theme-muted { color: var(--c-text-muted); }
+.text-theme-brand { color: var(--c-text-brand); }
+.text-theme-icon { color: var(--c-icon); }
+.text-theme-link { color: var(--c-link); }
+
+.border-theme { border-color: var(--c-border); }
+.border-theme-strong { border-color: var(--c-border-strong); }
+
+/* Card System */
+.card-theme {
+  background-color: var(--c-surface);
+  border: 1px solid var(--c-border);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+  border-radius: 0.75rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-theme-hover {
+  background-color: var(--c-surface);
+  border: 1px solid var(--c-border);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05);
+  border-radius: 0.75rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.card-theme-hover:hover {
+  border-color: var(--c-border-strong);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px);
+}
+
+/* Input System */
+.input-theme {
+  background-color: var(--c-surface);
+  border: 1px solid var(--c-border);
+  color: var(--c-text-primary);
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  transition: all 0.15s ease-in-out;
+}
+.input-theme:focus {
+  outline: none;
+  border-color: var(--c-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* Button System */
+.btn-primary {
+  background-color: var(--c-primary);
+  color: var(--c-on-primary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+.btn-primary:hover {
+  background-color: var(--c-primary-hover);
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+.btn-primary:focus-visible {
+  outline: 2px solid var(--c-primary);
+  outline-offset: 2px;
+}
+
+.btn-secondary {
+  background-color: var(--c-secondary);
+  color: var(--c-on-secondary);
+  font-weight: 600;
+  font-size: 0.875rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  border: 1px solid transparent;
+}
+.btn-secondary:hover {
+  background-color: var(--c-secondary-hover);
+  box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.2);
+}
+
+.btn-outline {
+  background-color: var(--c-surface);
+  border: 1px solid var(--c-border);
+  color: var(--c-text-primary);
+  font-weight: 500;
+  font-size: 0.875rem;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1rem;
+  transition: all 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+.btn-outline:hover {
+  background-color: var(--c-surface-elevated);
+  border-color: var(--c-border-strong);
+}
+
+/* Dynamic Auth Gradient */
+.auth-gradient {
+  background: linear-gradient(135deg, #1E1B4B 0%, #312E81 50%, #4338CA 100%);
+  color: #FFFFFF;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.88; transform: scale(1.01); }
+}
+.animate-pulse-glow {
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
+
+/* Custom Scrollbar for Enterprise SaaS */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--c-border-strong);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--c-text-muted);
+}
